@@ -7,32 +7,36 @@
   <title>Frontend Mentor | Newsletter sign-up form with success message</title>
 </head>
 <body>
+  <main>
+    <div class="subscription">
+      <div class="subscription__info">
+        <h1 class="subscription__title">Stay updated!</h1>
 
-  <!-- Sign-up form start -->
+        <p class="subscription__intro">Join 60,000+ product managers receiving monthly updates on:</p>
 
-  Stay updated!
+        <ul class="subscription__list">
+          <li class="subscription__item">Product discovery and building what matters</li>
+          <li class="subscription__item">Measuring to ensure updates are a success</li>
+          <li class="subscription__item">And much more!</li>
+        </ul>
 
-  Join 60,000+ product managers receiving monthly updates on:
+        <form class="subscription__form">
+          <label for="address">Email address</label>
+          <input id="address" type="email" placeholder="email@company.com" name="email" autocomplete="email" required>
+          <button class="subscription__button" type="submit">Subscribe to monthly newsletter</button>
+        </form>
+      </div>
+      <div class="subscription__illustration">
+        <img src="./assets/images/illustration-sign-up-desktop.svg" alt="">
+      </div>
+    </div>
 
-  Product discovery and building what matters
-  Measuring to ensure updates are a success
-  And much more!
-
-  Email address
-  email@company.com
-
-  Subscribe to monthly newsletter
-
-  <!-- Sign-up form end -->
-
-  <!-- Success message start -->
-
-  Thanks for subscribing!
-
-  A confirmation email has been sent to ash@loremcompany.com. 
-  Please open it and click the button inside to confirm your subscription.
-
-  Dismiss message
-
+    <div class="gratitude" hidden>
+      <img src="./assets/images/icon-success.svg" alt="">
+      <h1 class="gratitude__title">Thanks for subscribing!</h1>
+      <p class="gratitude__confirmation">A confirmation email has been sent to <span class="gratitude__email">ash@loremcompany.com</span>. Please open it and click the button inside to confirm your subscription.</p>
+      <button class="gratitude__button" type="button">Dismiss message</button>
+    </div>
+  </main>
 </body>
 </html>
