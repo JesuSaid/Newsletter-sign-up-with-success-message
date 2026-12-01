@@ -1,0 +1,37 @@
+:root {
+    --color-page-background: hsl(235, 18%, 26%);
+    --color-text: hsl(234, 29%, 20%);
+    --color-accent: hsl(4, 100%, 67%);
+    --color-placeholder: hsl(0, 0%,58%);
+    --color-surface: hsl(0, 0%, 100%);
+    --font-family: Roboto, sans-serif;
+}
+
+*, *::after, *::before {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: var(--font-family);
+    background-color: var(--color-page-background);
+    color: var(--color-text);
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+main {
+    background-color: var(--color-surface);
+}
+
+.subscription__form > input {
+    font: inherit;
+}
+
+.subscription__button {
+    font: inherit;
+}
+
+.gratitude__button {
+    font: inherit;
+}
