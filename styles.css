@@ -98,7 +98,7 @@ main {
     font: inherit;
     border-radius: 0.5rem;
     height: 3.5rem;
-    border: 1px solid var(--color-placeholder);
+    border: 0.0625rem solid var(--color-placeholder);
     margin-block: 0.5rem 1.5rem;
     padding-inline: 1rem;
 }
@@ -131,7 +131,7 @@ main {
 
 .gratitude__confirmation {
     margin: 0;
-    line-height: 24px;
+    line-height: 1.5rem;
     margin-block-end: 1rem;
 }
 
@@ -172,26 +172,26 @@ main {
     background-color: var(--color-error-background);
 }
 
-@media screen and (min-width: 640px) {
+@media screen and (min-width: 40rem) {
     body {
         padding: 2rem;
     }
 
     main {
         padding: 1.5rem 2.5rem;
-        border-radius: 36px;
-        max-width: 608px;
+        border-radius: 2.25rem;
+        max-width: 38rem;
         min-height: 0;
         margin: auto;
     }
 
     .subscription__info {
-        padding: 3rem 0rem;
+        padding: 3rem 0;
     }
 
     .subscription__title {
-        font-size: 48px;
-        line-height: 48px;
+        font-size: 3rem;
+        line-height: 1;
     }
 
     .subscription__list {
