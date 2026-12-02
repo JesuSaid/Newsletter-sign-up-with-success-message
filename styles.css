@@ -25,6 +25,7 @@ body {
 
 main {
     background-color: var(--color-surface);
+    min-height: 100vh;
 }
 
 .subscription__illustration > picture > img {
@@ -108,6 +109,39 @@ main {
 
 .subscription__form > :is(input:hover, input:focus-visible) {
     border-color: var(--color-text);
+}
+
+.gratitude:not([hidden]) {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    padding-inline: 1.5rem;
+    padding-block-end: 2rem;
+    padding-block-start: 8rem;
+    min-height: 100vh;
+}
+
+.gratitude__title {
+    margin: 0;
+    line-height: 1;
+    font-size: 2.5rem;
+    padding-block-start: 2rem;
+    padding-block-end: 1.5rem;
+}
+
+.gratitude__confirmation {
+    margin: 0;
+    line-height: 24px;
+    margin-block-end: 1rem;
+}
+
+.gratitude__confirmation > span {
+    font-weight: 700;
+}
+
+.gratitude__button {
+    min-width: 100%;
+    margin-block-start: auto;
 }
 
 .subscription__button, .gratitude__button {
