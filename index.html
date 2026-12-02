@@ -12,7 +12,11 @@
   <main>
     <div class="subscription">
       <div class="subscription__illustration">
-        <img src="./assets/images/illustration-sign-up-desktop.svg" alt="">
+        <picture>
+          <source media="(min-width: 769px)" srcset="./assets/images/illustration-sign-up-desktop.svg">
+          <source media="(min-width: 426px)" srcset="./assets/images/illustration-sign-up-tablet.svg">
+          <img src="./assets/images/illustration-sign-up-mobile.svg" alt="">
+        </picture>
       </div>
       <div class="subscription__info">
         <h1 class="subscription__title">Stay updated!</h1>
