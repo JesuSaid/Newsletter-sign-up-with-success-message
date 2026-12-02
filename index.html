@@ -30,8 +30,11 @@
         </ul>
 
         <form class="subscription__form">
-          <label for="address">Email address</label>
-          <input id="address" type="email" placeholder="email@company.com" name="email" autocomplete="email" required>
+          <div class="subscription__validation">
+            <label for="address">Email address</label>
+            <span id="email-error" hidden>Valid email required</span>
+          </div>
+          <input id="address" type="email" placeholder="email@company.com" name="email" autocomplete="email" aria-describedby="email-error" aria-invalid="false" required>
           <button class="subscription__button" type="submit">Subscribe to monthly newsletter</button>
         </form>
       </div>

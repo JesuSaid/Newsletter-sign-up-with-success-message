@@ -6,6 +6,7 @@
     --color-surface: hsl(0, 0%, 100%);
     --color-button-hover-start: #FF527B;
     --color-button-hover-end: #FF6A3A;
+    --color-error-background: hsl(4, 100%, 67%, 0.15);
     --font-family: Roboto, sans-serif;
 }
 
@@ -81,7 +82,12 @@ main {
     margin-block: 2rem;
 }
 
-.subscription__form > label {
+.subscription__validation {
+    display: flex;
+    justify-content: space-between;
+}
+
+.subscription__validation > label {
     font-size: 0.75rem;
     font-weight: 700;
     line-height: 1.5;
@@ -117,4 +123,17 @@ main {
 
 .subscription__button:hover, .gratitude__button:hover, .subscription__button:focus-visible, .gratitude__button:focus-visible {
     background: linear-gradient(90deg, var(--color-button-hover-start), var(--color-button-hover-end));
+}
+
+.subscription__validation > span {
+    font-size: 0.75rem;
+    font-weight: 700;
+    line-height: 1.5;
+    color: var(--color-accent);
+}
+
+.subscription__form > input[aria-invalid='true'] {
+    border-color: var(--color-accent);
+    color: var(--color-accent);
+    background-color: var(--color-error-background);
 }
