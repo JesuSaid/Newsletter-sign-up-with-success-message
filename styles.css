@@ -175,6 +175,10 @@ main {
 @media screen and (min-width: 40rem) {
     body {
         padding: 2rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 100vh;
     }
 
     main {
@@ -183,6 +187,10 @@ main {
         max-width: 38rem;
         min-height: 0;
         margin: auto;
+    }
+    main:has(.gratitude:not([hidden])) {
+        padding: 0;
+        max-width: 31.5rem;
     }
 
     .subscription__info {
@@ -197,16 +205,30 @@ main {
     .subscription__list {
         padding-block: 1rem;
     }
+
+    .gratitude:not([hidden]) {
+        padding-block-start: 3rem;
+        padding-block-end: 4rem;
+        padding-inline: 4rem;
+        min-height: 0;
+    }
+
+    .gratitude__title {
+        font-size: 3.5rem;
+        padding-block-start: 2.5rem;
+        padding-block-end: 1.5rem;
+    }
+
+    .gratitude__confirmation {
+        margin-block-end: 3rem;
+    }
+
+    .gratitude__button {
+        margin: 0;
+    }
 }
 
 @media screen and (min-width: 64rem) {
-    body {
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        min-height: 100vh;
-    }
-
     main {
         padding: 1.5rem;
         padding-inline-start: 3rem;
