@@ -189,12 +189,41 @@ main {
         padding: 3rem 0;
     }
 
-    .subscription__title {
+    .subscription__title, .gratitude__title {
         font-size: 3rem;
         line-height: 1;
     }
 
     .subscription__list {
         padding-block: 1rem;
+    }
+}
+
+@media screen and (min-width: 64rem) {
+    body {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 100vh;
+    }
+
+    main {
+        padding: 1.5rem;
+        padding-inline-start: 3rem;
+        max-width: 58rem;
+    }
+
+    .subscription:not([hidden]) {
+        display: flex;
+        flex-direction: row-reverse;
+        gap: 3rem;
+    }
+
+    .subscription__illustration {
+        max-width: 25rem;
+    }
+
+    .subscription__title, .gratitude__title {
+        font-size: 3.5rem;
     }
 }
