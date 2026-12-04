@@ -14,6 +14,16 @@ El formulario valida un correo, muestra un agradecimiento con la dirección intr
 - [Penpot · Referencias](https://design.penpot.app/?screen=workspace&team-id=2f1be954-9d1b-812a-8008-e7176a4d30b3&file-id=e7ca6b81-c0d3-8029-8009-05ea125f0959&page-id=e7ca6b81-c0d3-8029-8009-05ea125f095a)
 - [Penpot · Guía de estilos](https://design.penpot.app/?screen=workspace&team-id=2f1be954-9d1b-812a-8008-e7176a4d30b3&file-id=e7ca6b81-c0d3-8029-8009-05ea125f0959&page-id=aa5d57a0-c754-804d-8009-05ee9b528fbc)
 
+## Tecnologías utilizadas
+
+- HTML semántico y controles de formulario nativos.
+- CSS con propiedades personalizadas, BEM, Flexbox y propiedades lógicas.
+- Diseño mobile-first con media queries y medidas en `rem`.
+- Imágenes responsive mediante `picture` y recursos SVG.
+- Fuentes locales Roboto 400/700 mediante `@font-face`.
+- JavaScript sin frameworks: DOM, eventos y validación con `ValidityState`.
+- Atributos ARIA y gestión del foco para comunicar estados y cambios de vista.
+
 ## Funcionalidades
 
 - Envío mediante el botón o Enter, sin recargar la página.

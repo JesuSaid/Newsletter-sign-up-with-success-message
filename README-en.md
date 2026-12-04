@@ -14,6 +14,16 @@ The form validates an email address, displays a thank-you view with that address
 - [Penpot · References](https://design.penpot.app/?screen=workspace&team-id=2f1be954-9d1b-812a-8008-e7176a4d30b3&file-id=e7ca6b81-c0d3-8029-8009-05ea125f0959&page-id=e7ca6b81-c0d3-8029-8009-05ea125f095a)
 - [Penpot · Style guide](https://design.penpot.app/?screen=workspace&team-id=2f1be954-9d1b-812a-8008-e7176a4d30b3&file-id=e7ca6b81-c0d3-8029-8009-05ea125f0959&page-id=aa5d57a0-c754-804d-8009-05ee9b528fbc)
 
+## Built with
+
+- Semantic HTML and native form controls.
+- CSS custom properties, BEM, Flexbox, and logical properties.
+- Mobile-first responsive design with media queries and `rem` dimensions.
+- Responsive images through `picture` and SVG assets.
+- Local Roboto 400/700 fonts loaded with `@font-face`.
+- Vanilla JavaScript: DOM APIs, events, and `ValidityState` validation.
+- ARIA attributes and focus management for states and view changes.
+
 ## Features
 
 - Submission through the button or Enter without reloading the page.
