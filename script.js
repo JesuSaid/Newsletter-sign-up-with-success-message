@@ -6,6 +6,7 @@ const subscription = document.querySelector('.subscription')
 const gratitude = document.querySelector('.gratitude')
 const gratitudeEmail = gratitude.querySelector('.gratitude__email')
 const gratitudeTitle = gratitude.querySelector('.gratitude__title')
+const gratitudeButton = gratitude.querySelector('.gratitude__button')
 
 form.addEventListener('submit', (event) => {
     event.preventDefault()
@@ -24,6 +25,15 @@ form.addEventListener('input', (event) => {
         validateEmail()
     }
 } )
+
+gratitudeButton.addEventListener('click', () => {
+    gratitude.setAttribute('hidden', '')
+    subscription.removeAttribute('hidden')
+    form.reset()
+    emailCorrect()
+    sendEmail = false
+    input.focus()
+})
 
 function validateEmail () {
     if (input.validity.valueMissing === true) {
