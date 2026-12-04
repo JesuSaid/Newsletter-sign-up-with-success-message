@@ -1,112 +1,138 @@
-# Frontend Mentor - Newsletter sign-up form with success message
+# Newsletter sign-up with success message
 
-![Design preview for the Newsletter sign-up form with success message coding challenge](./preview.jpg)
+[English version](./README-en.md)
 
-## Welcome! 👋
+Solución del reto [Newsletter sign-up form with success message de Frontend Mentor](https://www.frontendmentor.io/challenges/newsletter-signup-form-with-success-message-3FC1AZbNrv), desarrollada con HTML, CSS y JavaScript.
 
-Thanks for checking out this front-end coding challenge.
+El formulario valida un correo, muestra un agradecimiento con la dirección introducida y permite volver a empezar. **Es una simulación de interfaz: no registra suscripciones ni envía correos**, aunque el texto de la referencia mencione un mensaje de confirmación.
 
-[Frontend Mentor](https://www.frontendmentor.io) challenges help you improve your coding skills by building realistic projects.
+## Enlaces
 
-**To do this challenge, you need a basic understanding of HTML, CSS and JavaScript.**
+- [Sitio publicado](https://jesusaid.github.io/Newsletter-sign-up-with-success-message/)
+- [Repositorio](https://github.com/JesuSaid/Newsletter-sign-up-with-success-message)
+- [Guía de estilos del reto](./style-guide.md)
+- [Penpot · Referencias](https://design.penpot.app/?screen=workspace&team-id=2f1be954-9d1b-812a-8008-e7176a4d30b3&file-id=e7ca6b81-c0d3-8029-8009-05ea125f0959&page-id=e7ca6b81-c0d3-8029-8009-05ea125f095a)
+- [Penpot · Guía de estilos](https://design.penpot.app/?screen=workspace&team-id=2f1be954-9d1b-812a-8008-e7176a4d30b3&file-id=e7ca6b81-c0d3-8029-8009-05ea125f0959&page-id=aa5d57a0-c754-804d-8009-05ee9b528fbc)
 
-## The challenge
+## Funcionalidades
 
-Your challenge is to build out this newsletter form and get it looking as close to the design as possible.
+- Envío mediante el botón o Enter, sin recargar la página.
+- Mensajes diferentes para campo vacío y formato de correo inválido.
+- Actualización del error mientras se escribe, después del primer intento de envío.
+- Confirmación únicamente tras enviar un correo válido, con la dirección insertada como texto.
+- Botón «Dismiss message» que reinicia el formulario y permite repetir el flujo.
+- Ilustraciones y distribución adaptadas a móvil, tablet y escritorio.
+- Estados de hover, foco y error, con gestión del foco entre las dos vistas.
 
-You can use any tools you like to help you complete the challenge. So if you've got something you'd like to practice, feel free to give it a go.
+## Capturas
 
-Your users should be able to:
+Las nueve capturas muestran la implementación en registro, error y agradecimiento. Pulsa una imagen para verla a su tamaño original.
 
-- Add their email and submit the form
-- See a success message with their email after successfully submitting the form
-- See form validation messages if:
-  - The field is left empty
-  - The email address is not formatted correctly
-- View the optimal layout for the interface depending on their device's screen size
-- See hover and focus states for all interactive elements on the page
+| Dispositivo | Registro | Error | Agradecimiento |
+| --- | --- | --- | --- |
+| Escritorio | [![Formulario en escritorio](./assets/images/Desktop.png)](./assets/images/Desktop.png) | [![Error de correo en escritorio](./assets/images/Desktop-error.png)](./assets/images/Desktop-error.png) | [![Agradecimiento en escritorio](./assets/images/Desktop-gratitude.png)](./assets/images/Desktop-gratitude.png) |
+| Tablet | [![Formulario en tablet](./assets/images/Tablet.png)](./assets/images/Tablet.png) | [![Error de correo en tablet](./assets/images/Tablet-error.png)](./assets/images/Tablet-error.png) | [![Agradecimiento en tablet](./assets/images/Tablet-gratitude.png)](./assets/images/Tablet-gratitude.png) |
+| Móvil | [![Formulario en móvil](./assets/images/Mobile.png)](./assets/images/Mobile.png) | [![Error de correo en móvil](./assets/images/Mobile-error.png)](./assets/images/Mobile-error.png) | [![Agradecimiento en móvil](./assets/images/Mobile-gratitude.png)](./assets/images/Mobile-gratitude.png) |
 
-### Want some support on the challenge? 
+## Ejecutar localmente
 
-[Join our community](https://www.frontendmentor.io/community) and ask questions in the **#help** channel.
+Clona el repositorio y abre `index.html` en un navegador moderno. También puedes usar un servidor estático local. No hay paquetes que instalar ni proceso de compilación. JavaScript debe estar habilitado para validar y cambiar de vista.
 
-## Where to find everything
+| Archivo | Responsabilidad |
+| --- | --- |
+| `index.html` | Estructura, formulario, imágenes responsive y confirmación |
+| `fonts.css` | Carga local de Roboto 400 y 700 |
+| `styles.css` | Tokens, componentes, estados y media queries |
+| `script.js` | Validación, cambio de vistas, reinicio y foco |
+| `assets/fonts/` | Fuentes y licencia |
+| `assets/images/` | Ilustraciones SVG, iconos, favicon y capturas |
 
-Your task is to build out the project to the designs inside the `/design` folder. You will find both a mobile and a desktop version of the design. 
+## Proceso e implementación
 
-The designs are in JPG static format. Using JPGs will mean that you'll need to use your best judgment for styles such as `font-size`, `padding` and `margin`. 
+El desarrollo se organizó en hitos y commits en inglés: estructura semántica y BEM, fuentes y estilos base, registro móvil, apariencia de error, confirmación móvil, tablet, escritorio, coherencia de unidades, validación, corrección mientras se escribe y flujo de agradecimiento y regreso.
 
-If you would like the Figma design file to gain experience using professional tools and build more accurate projects faster, you can [subscribe as a PRO member](https://www.frontendmentor.io/pro).
+### HTML y accesibilidad
 
-All the required assets for this project are in the `/assets` folder. The images are already exported for the correct screen size and optimized.
+Se utilizó un formulario nativo dentro de `main`, una lista para los beneficios y una etiqueta asociada al campo mediante `for` e `id`. El input incluye `type="email"`, `required`, `name` y `autocomplete="email"`.
 
-We also include variable and static font files for the required fonts for this project. You can choose to either link to Google Fonts or use the local font files to host the fonts yourself. Note that we've removed the static font files for the font weights that aren't needed for this project.
+El mensaje tiene un identificador único y el campo lo referencia con `aria-describedby`. `aria-invalid` cambia junto al estado visual. La vista inactiva usa `hidden`; los selectores `:not([hidden])` evitan que `display: flex` haga reaparecer contenido oculto. Las imágenes decorativas llevan `alt=""` y los botones conservan sus funciones nativas.
 
-There is also a `style-guide.md` file containing the information you'll need, such as color palette and fonts.
+El título de agradecimiento recibe foco mediante `focus()` y `tabindex="-1"`. Al cerrar, el foco vuelve al input. El contorno nativo se conserva y los estilos contemplan `:focus-visible`.
 
-## Using AI coding assistants
+### CSS y diseño responsive
 
-We've included two files to help you if you're using AI coding assistants (like Claude, GitHub Copilot, Cursor, etc.) while working on this challenge:
+Se aplicaron BEM, `box-sizing: border-box`, Flexbox y propiedades lógicas para márgenes y padding. Los colores se centralizan por función en `:root`. Roboto se carga localmente en pesos 400/700 con `font-display: swap`; campos y botones heredan la tipografía.
 
-- `AGENTS.md` - Contains detailed instructions for AI assistants on how to help you with this challenge. It's tailored to this challenge's difficulty level, so the AI will provide guidance appropriate to your learning stage—offering more support for beginner challenges and encouraging more independence on advanced ones.
-- `CLAUDE.md` - A pointer file that directs Claude-based tools to the AGENTS.md instructions.
+| Vista | Distribución |
+| --- | --- |
+| Base móvil | Ilustración superior a todo el ancho y contenido con `1.5rem` de padding lateral |
+| Desde `40rem` | Tarjeta vertical centrada, con ancho máximo de `38rem` e ilustración tablet |
+| Desde `64rem` | Registro en dos columnas mediante `row-reverse`, contenido a la izquierda e ilustración a la derecha; tarjeta de hasta `58rem` |
+| Agradecimiento desde `40rem` | Tarjeta de hasta `31.5rem`, con padding lateral de `4rem`, superior de `3rem` e inferior de `4rem` |
 
-**How to use them:** You don't need to do anything! These files are automatically detected by most AI coding tools. The AI will read them and adjust its behavior to be a better learning partner—guiding you toward solutions rather than just giving you the answers.
+`picture` selecciona primero la imagen de escritorio, después la de tablet y finalmente la móvil del `img`. Sus condiciones coinciden con las media queries. El tamaño de la imagen se controla con CSS, conservando su proporción.
 
-**Note:** These files are designed to help you *learn*, not to do the work for you. The AI is instructed to ask questions, give hints, and explain concepts rather than writing complete solutions.
+Las medidas y breakpoints usan `rem`; se mantienen porcentajes y unidades de viewport para proporciones y altura mínima, y un interlineado sin unidad donde es proporcional. El selector `main:has(.gratitude:not([hidden]))` ajusta la tarjeta exterior según la vista activa, sin alterar las medidas del registro.
 
-## Building your project
+La paleta base procede de `style-guide.md`. Para el hover se adoptó un degradado horizontal `#FF527B` → `#FF6A3A` como aproximación visual; esos tonos no estaban incluidos en la paleta básica. El fondo del campo inválido usa el acento HSL con 15 % de opacidad, sin volver transparentes el texto o el borde.
 
-Feel free to use any workflow that you feel comfortable with. Below is a suggested process, but do not feel like you need to follow these steps:
+### JavaScript y validación
 
-1. Initialize your project as a public repository on [GitHub](https://github.com/). Creating a repo will make it easier to share your code with the community if you need help. If you're not sure how to do this, [have a read-through of this Try Git resource](https://try.github.io/).
-2. Configure your repository to publish your code to a web address. This will also be useful if you need some help during a challenge as you can share the URL for your project with your repo URL. There are a number of ways to do this, and we provide some recommendations below.
-3. Look through the designs to start planning out how you'll tackle the project. This step is crucial to help you think ahead for CSS classes to create reusable styles.
-4. Before adding any styles, structure your content with HTML. Writing your HTML first can help focus your attention on creating well-structured content.
-5. Write out the base styles for your project, including general content styles, such as `font-family` and `font-size`.
-6. Start adding styles to the top of the page and work down. Only move on to the next section once you're happy you've completed the area you're working on.
+El script se carga con `defer`. El listener de `submit` cancela la navegación con `preventDefault()`. `novalidate` permite gestionar los mensajes propios, mientras `input.validity.valueMissing` y `input.validity.typeMismatch` consultan las restricciones del campo.
 
-## Deploying your project
+`validateEmail()` comparte la decisión entre envío y edición, actualiza la presentación mediante funciones pequeñas y devuelve `true` o `false`. La variable `sendEmail` registra si se intentó enviar; no significa que se haya enviado un correo real.
 
-As mentioned above, there are many ways to host your project for free. Our recommended hosts are:
+| Momento | Resultado |
+| --- | --- |
+| Escritura antes del primer envío | No se muestran errores anticipados |
+| Envío vacío | «Email address is required» y estado inválido |
+| Formato incorrecto | «Valid email required» y estado inválido |
+| Corrección tras intentar enviar | Se actualiza o retira el error mientras se escribe |
+| Envío válido | Se inserta el correo con `textContent`, cambia la vista y se enfoca el título |
+| Cierre del agradecimiento | `form.reset()`, limpieza del error, reinicio de la variable y foco en el input |
 
-- [GitHub Pages](https://pages.github.com/)
-- [Vercel](https://vercel.com/)
-- [Netlify](https://www.netlify.com/)
+La validación comprueba el formato que admite `type="email"`; no verifica que la dirección exista ni que pueda recibir mensajes.
 
-You can host your site using one of these solutions or any of our other trusted providers. [Read more about our recommended and trusted hosts](https://www.frontendmentor.io/guides/hosting-your-solution).
+## Aprendizajes
 
-## Create a custom `README.md`
+- Distinguir una colección de elementos de una referencia individual al usar los selectores del DOM.
+- Diferenciar `click` de `submit` y cancelar el envío en el evento adecuado.
+- Usar `getAttribute()` para leer y `setAttribute()` para modificar; establecer el error explícitamente, sin alternarlo en cada envío.
+- Elegir `let` para un estado que cambia y devolver booleanos para coordinar funciones.
+- Separar la validación de la navegación: corregir el correo debe limpiar el error, pero solo enviarlo debe mostrar el agradecimiento.
+- Entender que `tabindex` permite recibir foco y `focus()` lo mueve realmente.
+- Reconocer que `height: auto` no cancela `min-height` y que una altura mínima puede prevalecer sobre un máximo.
+- Controlar el padding en un solo nivel y limitar `:has()` al contenedor deseado.
+- Comparar las proporciones con la referencia, además de comprobar que no haya recortes; mantener las unidades coherentes ayudó a revisar medidas.
+- Reutilizar la cascada y las funciones sin copiar reglas o lógica innecesarias, y cerrar cada avance con un commit revisable.
 
-We strongly recommend overwriting this `README.md` with a custom one. We've provided a template inside the [`README-template.md`](./README-template.md) file in this starter code.
+## Pruebas realizadas
 
-The template provides a guide for what to add. A custom `README` will help you explain your project and reflect on your learnings. Please feel free to edit our template as much as you like.
+El autor completó la revisión manual final el **3 de diciembre de 2026** y reportó un funcionamiento correcto, sin anomalías en los ciclos repetidos.
 
-Once you've added your information to the template, delete this file and rename the `README-template.md` file to `README.md`. That will make it show up as your repository's README file.
+| Área | Comprobación reportada |
+| --- | --- |
+| Flujo | Vacío, inválido, corrección, envío válido, regreso y segundo correo diferente |
+| Teclado | Tab, Shift+Tab, Enter y foco al confirmar y al volver |
+| Responsive | Registro, error y agradecimiento a 320, 375, 768, 1024 y 1440px; revisión alrededor de los breakpoints |
+| Zoom | Contenido y controles revisados al 200 % y 400 % |
+| Recursos y consola | Fuentes e imágenes cargan; no se reportaron errores de consola |
 
-## Submitting your solution
+Las pruebas del flujo fueron manuales; el proyecto no incorpora una suite automatizada. Durante las revisiones también se utilizó `git diff --check` para detectar espacios sobrantes.
 
-Submit your solution on the platform for the rest of the community to see. Follow our ["Complete guide to submitting solutions"](https://www.frontendmentor.io/guides/how-to-submit-solutions) for tips on how to do this.
+## Próximos aprendizajes
 
-Remember, if you're looking for feedback on your solution, be sure to ask questions when submitting it. The more specific and detailed you are with your questions, the higher the chance you'll get valuable feedback from the community.
+Seguir practicando pruebas automatizadas del DOM, comprobaciones con lectores de pantalla y medición del contraste de todos los estados. Profundizar en la validación de formularios y en una futura integración con servidor como proyecto separado.
 
-## Sharing your solution
+## Recursos de consulta
 
-There are multiple places you can share your solution:
+- [MDN · picture](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/picture): selección de variantes de imagen.
+- [MDN · ValidityState](https://developer.mozilla.org/en-US/docs/Web/API/ValidityState): estados nativos de validez.
+- [MDN · Evento submit](https://developer.mozilla.org/en-US/docs/Web/API/HTMLFormElement/submit_event): manejo del envío.
+- [MDN · :has()](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Selectors/:has): selección del contenedor según sus descendientes.
 
-1. Share your solution page in the **#finished-projects** channel of our [community](https://www.frontendmentor.io/community). 
-2. Share on [X (formerly Twitter)](https://x.com/frontendmentor) and mention **@frontendmentor**, including the repo and live URLs in your post. We'd love to take a look at what you've built and help share it around.
-3. Share your solution on [LinkedIn](https://www.linkedin.com/company/frontend-mentor/).
-4. Blog about your experience building your project. Writing about your workflow, technical choices, and talking through your code is a brilliant way to reinforce what you've learned. Great platforms to write on are [dev.to](https://dev.to/), [Hashnode](https://hashnode.com/), and [CodeNewbie](https://community.codenewbie.org/).
+## Colaboración con IA y autoría
 
-We provide templates to help you share your solution once you've submitted it on the platform. Please do edit them and include specific questions when you're looking for feedback. 
+Desarrollado por [JesuSaid](https://github.com/JesuSaid). Frontend Mentor proporcionó el reto y sus recursos visuales; las páginas de Penpot ayudaron a contrastar la composición.
 
-The more specific you are with your questions the more likely it is that another member of the community will give you feedback.
-
-## Got feedback for us?
-
-We love receiving feedback! We're always looking to improve our challenges and our platform. So if you have anything you'd like to mention, please email hi[at]frontendmentor[dot]io.
-
-This challenge is completely free. Please share it with anyone who will find it useful for practice.
-
-**Have fun building!** 🚀
+ChatGPT/Codex se utilizó como apoyo para planificar hitos, revisar los avances, explicar errores de HTML/CSS/JavaScript, proponer commits y redactar la documentación. La implementación se trabajó progresivamente por el autor, con revisiones guiadas; Codex también realizó la conversión solicitada a `rem` y preparó los README y su commit final. Las comprobaciones manuales del flujo y las capturas fueron realizadas por el autor.
